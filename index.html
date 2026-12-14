@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="Munther Hassan Hilal — cybersecurity and ethical hacking instructor with 15 years of experience. OSCE³ certified by OffSec. Training and technical services.">
+  <meta name="keywords" content="Munther Hassan Hilal, منذر حسن هلال, cybersecurity instructor, ethical hacking, OSCE3, OffSec, penetration testing training">
+  <meta property="og:title" content="Munther Hassan Hilal | Cybersecurity & Ethical Hacking">
+  <meta property="og:description" content="Cybersecurity and ethical hacking training, consulting, and technical services.">
+  <meta property="og:type" content="website">
+  <title>Munther Hassan Hilal | Cybersecurity & Ethical Hacking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080d18;--panel:#101a2b;--panel2:#0c1422;--line:#1d2b42;--text:#eef4ff;--muted:#a7b5ca;--blue:#54a8ff;--cyan:#64e2ed;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#112846 0,transparent 36%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+    .brand{font-weight:800;letter-spacing:.2px}.brand span{color:var(--blue)}.navlinks{display:flex;gap:25px;color:var(--muted);font-size:14px}.navlinks a:hover{color:white}
+    .lang{border:1px solid var(--line);background:#101a2b;color:var(--text);padding:9px 13px;border-radius:10px;cursor:pointer;font-weight:700}
+    .hero{padding:105px 0 88px;display:grid;grid-template-columns:1.25fr .75fr;gap:60px;align-items:center}
+    .eyebrow{display:inline-flex;gap:9px;align-items:center;color:#9ecbff;background:#122642;border:1px solid #24466e;border-radius:30px;padding:7px 13px;font-size:12px;font-weight:700;letter-spacing:.7px;text-transform:uppercase}
+    .dot{width:7px;height:7px;background:var(--cyan);border-radius:50%;box-shadow:0 0 14px var(--cyan)}
+    h1{font-size:clamp(42px,6vw,72px);line-height:1.05;letter-spacing:-2.5px;margin:24px 0 18px}h1 span{background:linear-gradient(100deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:19px;color:#c0cde0;max-width:650px;margin:0 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:11px;font-weight:700;font-size:14px;border:1px solid #2d527e;background:linear-gradient(120deg,#2479d2,#2359a0);box-shadow:0 10px 30px #0b5bb333}
+    .btn.secondary{background:#111c2d;border-color:var(--line);box-shadow:none;color:#dbe8fa}
+    .credential{background:linear-gradient(145deg,#13243a,#0c1524);border:1px solid #29415f;border-radius:22px;padding:30px;box-shadow:0 25px 80px #0005;position:relative;overflow:hidden}
+    .credential:before{content:"";position:absolute;width:230px;height:230px;border:1px solid #4da8ff33;border-radius:50%;right:-100px;top:-110px;box-shadow:0 0 0 25px #4da8ff08,0 0 0 55px #4da8ff05}
+    .seal{width:58px;height:58px;border-radius:17px;display:grid;place-items:center;background:#173a60;color:#8dc8ff;font-size:25px;font-weight:800;margin-bottom:27px}
+    .cred-label{font-size:11px;color:#91a9c7;text-transform:uppercase;letter-spacing:1.5px;font-weight:700}.cred-title{font-size:29px;font-weight:800;margin:4px 0}.cred-sub{color:var(--muted);font-size:14px}
+    .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:25px}.stat{border-top:1px solid #ffffff1c;padding-top:14px}.stat strong{font-size:24px;display:block}.stat span{font-size:12px;color:var(--muted)}
+    section{padding:76px 0;border-top:1px solid #ffffff10}.section-kicker{color:var(--cyan);font-size:12px;text-transform:uppercase;letter-spacing:1.6px;font-weight:800}
+    h2{font-size:clamp(30px,4vw,42px);letter-spacing:-1px;line-height:1.15;margin:10px 0 15px}.section-intro{color:var(--muted);max-width:700px;margin:0 0 30px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(160deg,#111e31,#0c1422);border:1px solid var(--line);border-radius:17px;padding:24px;min-height:190px}
+    .icon{width:40px;height:40px;border-radius:12px;background:#163353;color:#79bdff;display:grid;place-items:center;font-size:19px;margin-bottom:18px}
+    .card h3{margin:0 0 8px;font-size:18px}.card p{color:var(--muted);font-size:14px;margin:0}
+    .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}.aboutbox{border:1px solid var(--line);border-radius:18px;padding:25px;background:#0d1726}.aboutbox strong{font-size:35px;display:block}.aboutbox span{color:var(--muted);font-size:13px}
+    .credential-line{display:flex;gap:14px;align-items:flex-start;padding:17px 0;border-bottom:1px solid #ffffff12}.credential-line:last-child{border:0}.check{color:var(--cyan);font-size:19px}
+    .contact{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:32px;border:1px solid #29415f;background:linear-gradient(120deg,#132944,#0d1929);border-radius:20px}
+    footer{padding:28px 0;color:#8495ad;font-size:12px;border-top:1px solid #ffffff12}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    [dir="rtl"]{font-family:"IBM Plex Sans Arabic","DM Sans",sans-serif}[dir="rtl"] h1{letter-spacing:0;line-height:1.25}[dir="rtl"] .navlinks{direction:rtl}
+    @media(max-width:800px){.hero,.about{grid-template-columns:1fr;gap:35px}.hero{padding:75px 0}.grid{grid-template-columns:1fr}.navlinks{display:none}.contact{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="#">MUNTHER<span>.</span></a>
+  <nav class="navlinks"><a href="#about" data-en="About" data-ar="نبذة عني">About</a><a href="#expertise" data-en="Expertise" data-ar="مجالات الخبرة">Expertise</a><a href="#services" data-en="Services" data-ar="الخدمات">Services</a><a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a></nav>
+  <button class="lang" id="langBtn" type="button">العربية</button>
+</header>
+<main>
+  <div class="wrap hero">
+    <div>
+      <div class="eyebrow"><i class="dot"></i><span data-en="Cybersecurity • Ethical Hacking" data-ar="الأمن السيبراني • الاختراق الأخلاقي">Cybersecurity • Ethical Hacking</span></div>
+      <h1 data-en="Munther Hassan <span>Hilal</span>" data-ar="منذر حسن <span>هلال</span>">Munther Hassan <span>Hilal</span></h1>
+      <p class="lead" data-en="Cybersecurity and Ethical Hacking Instructor with 15 years of experience. OSCE³ certified by OffSec." data-ar="مدرب في الأمن السيبراني والاختراق الأخلاقي، بخبرة 15 عاماً، وحاصل على شهادة OSCE³ من OffSec.">Cybersecurity and Ethical Hacking Instructor with 15 years of experience. OSCE³ certified by OffSec.</p>
+      <div class="actions"><a class="btn" href="#contact" data-en="Discuss training or services" data-ar="ناقش دورة أو خدمة">Discuss training or services</a><a class="btn secondary" href="#expertise" data-en="Explore expertise" data-ar="استكشف مجالات الخبرة">Explore expertise</a></div>
+    </div>
+    <aside class="credential">
+      <div class="seal">³</div><div class="cred-label" data-en="Professional certification" data-ar="الشهادة المهنية">Professional certification</div>
+      <div class="cred-title">OSCE³</div><div class="cred-sub">OffSec Certified Expert 3</div>
+      <div class="stats"><div class="stat"><strong>15+</strong><span data-en="Years of experience" data-ar="عاماً من الخبرة">Years of experience</span></div><div class="stat"><strong>OSCE³</strong><span data-en="OffSec certification" data-ar="اعتماد OffSec">OffSec certification</span></div></div>
+    </aside>
+  </div>
+
+  <section id="about"><div class="wrap about">
+    <div><div class="section-kicker" data-en="About" data-ar="نبذة عني">About</div><h2 data-en="Knowledge built through practice." data-ar="خبرة عملية ومعرفة متخصصة.">Knowledge built through practice.</h2><div class="aboutbox"><strong>15 Years</strong><span data-en="Professional experience in cybersecurity" data-ar="من الخبرة المهنية في الأمن السيبراني">Professional experience in cybersecurity</span></div></div>
+    <div><p class="section-intro" data-en="I am Munther Hassan Hilal, a cybersecurity and ethical hacking instructor. My professional focus is helping individuals and organizations build practical security knowledge, understand offensive security concepts, and strengthen their technical capabilities." data-ar="أنا منذر حسن هلال، مدرب في الأمن السيبراني والاختراق الأخلاقي. أركز مهنياً على مساعدة الأفراد والمؤسسات على اكتساب معرفة أمنية عملية، وفهم مفاهيم الأمن الهجومي، وتطوير قدراتهم التقنية.">I am Munther Hassan Hilal, a cybersecurity and ethical hacking instructor. My professional focus is helping individuals and organizations build practical security knowledge, understand offensive security concepts, and strengthen their technical capabilities.</p>
+      <div class="credential-line"><span class="check">✓</span><div><b>OSCE³</b><div class="cred-sub" data-en="OffSec Certified Expert 3" data-ar="شهادة الخبير المعتمد من OffSec – المستوى الثالث">OffSec Certified Expert 3</div></div></div>
+      <div class="credential-line"><span class="check">✓</span><div><b data-en="15 years of experience" data-ar="15 عاماً من الخبرة">15 years of experience</b><div class="cred-sub" data-en="Cybersecurity and ethical hacking" data-ar="في الأمن السيبراني والاختراق الأخلاقي">Cybersecurity and ethical hacking</div></div></div>
+    </div>
+  </div></section>
+
+  <section id="expertise"><div class="wrap">
+    <div class="section-kicker" data-en="Areas of expertise" data-ar="مجالات الخبرة">Areas of expertise</div><h2 data-en="Practical security disciplines." data-ar="مجالات أمنية وتدريبية عملية.">Practical security disciplines.</h2>
+    <p class="section-intro" data-en="Training and professional learning focused on authorized, ethical, and responsible security practice." data-ar="تدريب وتعلم مهني يركز على الممارسات الأمنية المصرح بها والأخلاقية والمسؤولة.">Training and professional learning focused on authorized, ethical, and responsible security practice.</p>
+    <div class="grid">
+      <article class="card"><div class="icon">⌘</div><h3 data-en="Ethical Hacking" data-ar="الاختراق الأخلاقي">Ethical Hacking</h3><p data-en="Structured learning in ethical hacking methods, security fundamentals, and responsible testing." data-ar="تعلم منهجي لأساليب الاختراق الأخلاقي وأساسيات الأمن والاختبار المسؤول.">Structured learning in ethical hacking methods, security fundamentals, and responsible testing.</p></article>
+      <article class="card"><div class="icon">⌁</div><h3 data-en="Offensive Security" data-ar="الأمن الهجومي">Offensive Security</h3><p data-en="Understanding offensive security concepts and authorized penetration-testing workflows." data-ar="فهم مفاهيم الأمن الهجومي وسير عمل اختبار الاختراق ضمن نطاق مصرح به.">Understanding offensive security concepts and authorized penetration-testing workflows.</p></article>
+      <article class="card"><div class="icon">▣</div><h3 data-en="Cybersecurity Training" data-ar="التدريب في الأمن السيبراني">Cybersecurity Training</h3><p data-en="Practical courses and mentoring designed to develop technical skills and security awareness." data-ar="دورات عملية وإرشاد تدريبي لتطوير المهارات التقنية والوعي الأمني.">Practical courses and mentoring designed to develop technical skills and security awareness.</p></article>
+    </div>
+  </div></section>
+
+  <section id="services"><div class="wrap">
+    <div class="section-kicker" data-en="Services" data-ar="الخدمات">Services</div><h2 data-en="Training, consulting & technology." data-ar="التدريب والاستشارات والخدمات التقنية.">Training, consulting & technology.</h2>
+    <div class="grid">
+      <article class="card"><div class="icon">◈</div><h3 data-en="Professional Courses" data-ar="الدورات المهنية">Professional Courses</h3><p data-en="Cybersecurity and ethical hacking courses for learners and technical teams." data-ar="دورات في الأمن السيبراني والاختراق الأخلاقي للمتعلمين والفرق التقنية.">Cybersecurity and ethical hacking courses for learners and technical teams.</p></article>
+      <article class="card"><div class="icon">⌕</div><h3 data-en="Security Consulting" data-ar="الاستشارات الأمنية">Security Consulting</h3><p data-en="Security guidance and assessment planning for systems you own or are explicitly authorized to test." data-ar="إرشاد أمني وتخطيط للتقييم على الأنظمة التي تملكها أو لديك تصريح صريح باختبارها.">Security guidance and assessment planning for systems you own or are explicitly authorized to test.</p></article>
+      <article class="card"><div class="icon">⌘</div><h3 data-en="Technical & Software Services" data-ar="الخدمات التقنية والبرمجية">Technical & Software Services</h3><p data-en="Technical support and software-oriented services. Scope and availability can be discussed directly." data-ar="خدمات الدعم التقني والخدمات المرتبطة بالبرمجيات، ويمكن مناقشة نطاق العمل والتوفر مباشرة.">Technical support and software-oriented services. Scope and availability can be discussed directly.</p></article>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap contact">
+    <div><div class="section-kicker" data-en="Get in touch" data-ar="تواصل معي">Get in touch</div><h2 data-en="Let's discuss your goals." data-ar="لنتحدث عن أهدافك.">Let's discuss your goals.</h2><p class="section-intro" style="margin:0" data-en="For training, mentoring, consulting, or technical service inquiries, add your preferred contact details here." data-ar="للاستفسار عن التدريب أو الإرشاد أو الاستشارات أو الخدمات التقنية، أضف وسيلة التواصل المفضلة لديك هنا.">For training, mentoring, consulting, or technical service inquiries, add your preferred contact details here.</p></div>
+    <div class="actions"><a class="btn" href="mailto:muntherhassan7@icloud.com" data-en="Email me" data-ar="راسلني بالبريد">Email me</a><a class="btn secondary" href="https://www.linkedin.com/qr/AQDR2wuo4zxC-eL_BIr8U2K3-JxxC9ZjML6-dmvrLMMVwAUh6540OTNHHnNbkQwDb76SxK8AKBqgBqh24h7i5P6KoSu6xMU9fqk?trkCode=inapp" target="_blank" rel="noopener" data-en="LinkedIn profile" data-ar="حساب LinkedIn">LinkedIn profile</a></div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Munther Hassan Hilal</span><span data-en="Cybersecurity • Ethical Hacking • Technical Services" data-ar="الأمن السيبراني • الاختراق الأخلاقي • الخدمات التقنية">Cybersecurity • Ethical Hacking • Technical Services</span></div></footer>
+<script>
+  const btn=document.getElementById('langBtn');
+  let lang='en';
+  function setLang(next){
+    lang=next;document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+    document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=el.dataset[lang]});
+    btn.textContent=lang==='en'?'العربية':'English';
+  }
+  btn.addEventListener('click',()=>setLang(lang==='en'?'ar':'en'));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
